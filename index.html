@@ -268,6 +268,21 @@
       @media (prefers-color-scheme: dark) { .tag { color: var(--gold-bright); } }
       .tag.solid { background: var(--gold); color: #131007; border-color: var(--gold); }
 
+
+      /* ---------- Store ---------- */
+      .store .feat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-bottom: 38px; }
+      @media (max-width: 860px) { .store .feat-grid { grid-template-columns: 1fr; } }
+      .card .cover-contain { aspect-ratio: 1; object-fit: contain; width: 100%; padding: 44px; background: #0d0b08; }
+      .price-row { display: flex; align-items: center; gap: 16px; padding: 4px 20px 20px; margin-top: auto; }
+      .price { font-family: "Cinzel", serif; font-size: 23px; font-weight: 700; margin-right: auto; }
+      .store-sub { font-family: "Cinzel", serif; font-size: 19px; font-weight: 700; letter-spacing: 0.05em; margin: 4px 0 16px; }
+      .srows { display: flex; flex-direction: column; gap: 12px; }
+      .srow { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; }
+      .srow .s-title { font-weight: 700; font-size: 16.5px; }
+      .srow .s-meta { color: var(--ink-faint); font-size: 13.5px; }
+      .srow .s-price { margin-left: auto; font-family: "Cinzel", serif; font-weight: 700; font-size: 17px; }
+      .store-note { margin-top: 22px; font-size: 14px; color: var(--ink-faint); }
+
       /* ---------- Videos ---------- */
       .videos { background: var(--bg-2); border-block: 1px solid var(--line); }
       .vid-feature { margin-bottom: 26px; }
@@ -592,6 +607,7 @@
         </a>
         <nav class="main" aria-label="Site">
           <a href="#music">Music</a>
+          <a href="#store">Store</a>
           <a href="#videos">Videos</a>
           <a href="#about">The Drummer</a>
           <a href="#gallery">Gallery</a>
@@ -671,6 +687,98 @@
             <p>All seven RUAA releases — full tracks, straight from the streaming masters. Press play.</p>
           </div>
           <div class="grid" id="musicGrid"><!-- cards injected by script --></div>
+        </div>
+      </section>
+
+      <!-- ============ STORE ============ -->
+      <section class="store" id="store">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="rule"></div>
+            <h2>The Store</h2>
+            <p>Buy direct from the band &mdash; no middleman. Downloads are delivered by email the moment you check out. Our checkout opens <b>December 2</b>, and the buttons below go live with it.</p>
+          </div>
+
+          <div class="feat-grid">
+            <article class="card">
+              <img class="cover" src="assets/asset-039.jpg" alt="Path of the Fallen digital album artwork — Robbie facing an attic mirror where Anubis looks back" />
+              <div class="card-body">
+                <h3>Path of the Fallen &mdash; The Complete Collection</h3>
+                <div class="meta"><span>Digital album</span><span class="dot"></span><span>All 8 tracks</span><span class="dot"></span><span>26:04</span></div>
+                <p class="note">Every RUAA track in one download &mdash; 320 kbps MP3, yours to keep, straight from CMMG Records.</p>
+              </div>
+              <div class="price-row">
+                <span class="price">$9.99</span>
+                <a class="btn btn-gold" href="https://shop.ruaamusic.com/products/path-of-the-fallen-digital">Buy &amp; Download</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="cover-contain" src="assets/asset-001.png" alt="RUAA logo" />
+              <div class="card-body">
+                <h3>Path of the Fallen &mdash; CD</h3>
+                <div class="meta"><span>Jewel case CD</span><span class="dot"></span><span>Ships by mail</span></div>
+                <p class="note">The four-track CD: &ldquo;The Shield&rdquo; and &ldquo;Feral Layers,&rdquo; plus &ldquo;The Insurgent&rdquo; and &ldquo;Anubis at the Gates&rdquo; instrumentals.</p>
+              </div>
+              <div class="price-row">
+                <span class="price">$20</span>
+                <a class="btn btn-gold" href="https://shop.ruaamusic.com/products/path-of-the-fallen-cd">Buy the CD</a>
+              </div>
+            </article>
+          </div>
+
+          <h3 class="store-sub">Singles &mdash; download the track</h3>
+          <div class="srows">
+            <div class="srow">
+              <span class="s-title">The Shield</span>
+              <span class="s-meta">Single · 3:23</span>
+              <span class="s-price">$1.29</span>
+              <a class="btn btn-gold btn-small" href="https://shop.ruaamusic.com/products/the-shield">Buy &amp; Download</a>
+            </div>
+            <div class="srow">
+              <span class="s-title">Feral Layers</span>
+              <span class="s-meta">Single · 2:58</span>
+              <span class="s-price">$1.29</span>
+              <a class="btn btn-gold btn-small" href="https://shop.ruaamusic.com/products/feral-layers">Buy &amp; Download</a>
+            </div>
+            <div class="srow">
+              <span class="s-title">House of Four Walls</span>
+              <span class="s-meta">Single · 3:05</span>
+              <span class="s-price">$1.29</span>
+              <a class="btn btn-gold btn-small" href="https://shop.ruaamusic.com/products/house-of-four-walls">Buy &amp; Download</a>
+            </div>
+            <div class="srow">
+              <span class="s-title">Step Up To The Altar</span>
+              <span class="s-meta">Single · 3:03</span>
+              <span class="s-price">$1.29</span>
+              <a class="btn btn-gold btn-small" href="https://shop.ruaamusic.com/products/step-up-to-the-altar">Buy &amp; Download</a>
+            </div>
+            <div class="srow">
+              <span class="s-title">Far from Home</span>
+              <span class="s-meta">Single · 4:29</span>
+              <span class="s-price">$1.29</span>
+              <a class="btn btn-gold btn-small" href="https://shop.ruaamusic.com/products/far-from-home">Buy &amp; Download</a>
+            </div>
+            <div class="srow">
+              <span class="s-title">The Insurgent</span>
+              <span class="s-meta">Instrumental single · 2:26</span>
+              <span class="s-price">$1.29</span>
+              <a class="btn btn-gold btn-small" href="https://shop.ruaamusic.com/products/the-insurgent">Buy &amp; Download</a>
+            </div>
+            <div class="srow">
+              <span class="s-title">No Decision</span>
+              <span class="s-meta">Instrumental single · 2:47</span>
+              <span class="s-price">$1.29</span>
+              <a class="btn btn-gold btn-small" href="https://shop.ruaamusic.com/products/no-decision">Buy &amp; Download</a>
+            </div>
+            <div class="srow">
+              <span class="s-title">The Anubis at the Gates</span>
+              <span class="s-meta">Instrumental single · 3:53</span>
+              <span class="s-price">$1.29</span>
+              <a class="btn btn-gold btn-small" href="https://shop.ruaamusic.com/products/anubis-at-the-gates">Buy &amp; Download</a>
+            </div>
+          </div>
+          <p class="store-note">Secure checkout powered by Fourthwall. Questions about an order: canalesmusicmanagementgroup@gmail.com</p>
         </div>
       </section>
 
@@ -921,6 +1029,7 @@
               <h4>Site</h4>
               <ul>
                 <li><a href="#music">Music</a></li>
+                <li><a href="#store">Store</a></li>
                 <li><a href="#videos">Videos</a></li>
                 <li><a href="#about">The Drummer</a></li>
                 <li><a href="#gallery">Gallery</a></li>
